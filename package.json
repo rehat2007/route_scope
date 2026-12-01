@@ -41,11 +41,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/routescope.git"
+    "url": "git+https://github.com/rehat2007/route_scope.git"
   },
-  "homepage": "https://github.com/your-username/routescope#readme",
+  "homepage": "https://github.com/rehat2007/route_scope#readme",
   "bugs": {
-    "url": "https://github.com/your-username/routescope/issues"
+    "url": "https://github.com/rehat2007/route_scope/issues"
   },
   "dependencies": {
     "acorn": "^8.19.0",
