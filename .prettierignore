@@ -1,0 +1,7 @@
+coverage/
+tmp/
+test/fixtures/
+BUILD_GUIDE.md
+docs/BUILD_GUIDE.md
+docs/API.md
+docs/api-architecture.mmd

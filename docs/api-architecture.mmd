@@ -1,0 +1,20 @@
+flowchart LR
+  r0["GET /"]
+  f_0["src/app.js"]
+  f_0 --> r0
+  r1["GET /api/users"]
+  f_1["src/routes/users.js"]
+  f_1 --> r1
+  r2["POST /api/users"]
+  f_1 --> r2
+  r3["GET /api/users/:id"]
+  f_1 --> r3
+  r4["PATCH /api/users/:id"]
+  f_1 --> r4
+  r5["DELETE /api/users/:id"]
+  f_1 --> r5
+  r6["GET /api/users/:userId"]
+  f_1 --> r6
+  r7["GET /health"]
+  f_2["src/routes/health.js"]
+  f_2 --> r7
